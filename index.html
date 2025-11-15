@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Codaris - Agence de développement web premium. Des sites qui convertissent, à votre image. Développement sur-mesure, UX/UI design premium et accompagnement stratégique." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Codaris - Agence de développement web premium" />
+    <meta property="og:description" content="Des sites qui convertissent, à votre image. Studio de développement web pour les marques qui veulent plus que 'juste un site'." />
+    <meta property="og:url" content="https://codaris.fr" />
+    <meta property="og:image" content="https://codaris.fr/og-image.jpg" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Codaris - Agence de développement web premium" />
+    <meta name="twitter:description" content="Des sites qui convertissent, à votre image." />
+    
+    <title>Codaris - Agence de développement web premium</title>
+
+    <!-- FONTS MONUMENTALES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- SECTION HERO -->
+    <section class="hero" id="home">
+        <nav class="navbar" role="navigation" aria-label="Navigation principale">
+            <div class="logo" aria-label="Codaris - Retour à l'accueil">CODARIS</div>
+            <button 
+                class="menu-icon" 
+                id="openMenu" 
+                aria-label="Ouvrir le menu de navigation"
+                aria-expanded="false"
+                aria-controls="sideMenu"
+            >
+                ☰
+            </button>
+        </nav>
+
+        <div class="hero-content">
+            <!-- On met le texte complet dans data-text pour l'animation typewriter -->
+            <h1 class="hero-tagline" id="heroTitle"
+               data-text="Des sites a votre image, qui convertissent.">
+                Des sites a votre image, qui convertissent.
+            </h1>
+            <p class="hero-sub" id="heroSub">
+                Studio de développement web pour les marques qui veulent plus
+                que "juste un site".
+            </p>
+            <div class="hero-ctas" id="heroCtas">
+                <a href="#contact" class="hero-btn">Demander un devis</a>
+                <a href="#projects" class="hero-btn ghost">Voir nos projets</a>
+            </div>
+        </div>
+
+        <!-- Flèche animée de conversion -->
+        <div class="hero-arrow" id="heroArrow" aria-hidden="true">
+            <svg viewBox="0 -20 600 300" xmlns="http://www.w3.org/2000/svg" class="arrow-svg">
+                <!-- Ligne diagonale courbe avec 2-3 variations clairement visibles (croissance/décroissance) -->
+                <path 
+                    id="arrow-line" 
+                    d="M 30 270 C 80 240, 120 220, 150 240 C 180 260, 200 240, 230 220 C 260 200, 280 180, 310 200 C 340 220, 360 200, 390 180 C 420 160, 440 140, 470 120 C 500 100, 520 80, 550 60 C 580 40, 600 20, 630 0" 
+                    stroke="rgba(255, 255, 255, 0.9)" 
+                    stroke-width="5" 
+                    fill="none" 
+                    stroke-linecap="round"
+                />
+                <!-- Pointe de la flèche (sera orientée dynamiquement) -->
+                <g id="arrow-head-group">
+                    <path 
+                        id="arrow-head" 
+                        d="M 0 0 L -15 10 L -5 5 L -10 15 Z" 
+                        stroke="rgba(255, 255, 255, 0.9)" 
+                        stroke-width="5" 
+                        fill="rgba(255, 255, 255, 0.9)"
+                        stroke-linejoin="round"
+                    />
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- MARQUEE CONTINU #1 (sous le hero) -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Développement web sur-mesure</span>
+            <span>UX / UI design premium</span>
+            <span>Sites qui convertissent</span>
+            <span>Funnels optimisés</span>
+            <span>Accompagnement stratégique</span>
+            <span>Développement web sur-mesure</span>
+            <span>UX / UI design premium</span>
+            <span>Sites qui convertissent</span>
+            <span>Funnels optimisés</span>
+            <span>Accompagnement stratégique</span>
+            <span>Développement web sur-mesure</span>
+            <span>UX / UI design premium</span>
+            <span>Sites qui convertissent</span>
+            <span>Funnels optimisés</span>
+            <span>Accompagnement stratégique</span>
+            <span>Développement web sur-mesure</span>
+            <span>UX / UI design premium</span>
+            <span>Sites qui convertissent</span>
+            <span>Funnels optimisés</span>
+            <span>Accompagnement stratégique</span>
+            <span>Développement web sur-mesure</span>
+            <span>UX / UI design premium</span>
+            <span>Sites qui convertissent</span>
+            <span>Funnels optimisés</span>
+            <span>Accompagnement stratégique</span>
+            <span>Développement web sur-mesure</span>
+            <span>UX / UI design premium</span>
+            <span>Sites qui convertissent</span>
+            <span>Funnels optimisés</span>
+            <span>Accompagnement stratégique</span>
+            <span>Développement web sur-mesure</span>
+            <span>UX / UI design premium</span>
+            <span>Sites qui convertissent</span>
+            <span>Funnels optimisés</span>
+            <span>Accompagnement stratégique</span>
+            <span>Développement web sur-mesure</span>
+            <span>UX / UI design premium</span>
+            <span>Sites qui convertissent</span>
+            <span>Funnels optimisés</span>
+            <span>Accompagnement stratégique</span>
+        </div>
+    </div>
+
+    <main>
+    <!-- SECTION PROJETS -->
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-inner">
+            <h2 class="section-title" id="projects-title">Nos projets</h2>
+
+        </div>
+
+        <div class="projects-scroller">
+            <div class="projects-track">
+                <!-- LOT 1 -->
+                <a href="#project-1" class="project-card" aria-label="Voir le projet Portfolio créatif">
+                    <div class="project-body">
+                        <img src="assets/projet_1.png" alt="Portfolio créatif – Projet 1">
+                    </div>
+                    <div class="project-footer">Projet 1 • Portfolio créatif</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_2.png" alt="Site pour DJs et producteurs – Projet 2">
+                    </div>
+                    <div class="project-footer">Projet 2 • Site pour DJs &amp; producteurs</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_3.png" alt="Site d’association de secourisme – Projet 3">
+                    </div>
+                    <div class="project-footer">Projet 3 • Association de secourisme</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_4.png" alt="Site e-commerce magasin de vêtements – Projet 4">
+                    </div>
+                    <div class="project-footer">Projet 4 • Magasin de vêtements</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_5.png" alt="Site d’agence de voyage – Projet 5">
+                    </div>
+                    <div class="project-footer">Projet 5 • Agence de voyage</div>
+                </a>
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_1.png" alt="Portfolio créatif – Projet 1">
+                    </div>
+                    <div class="project-footer">Projet 1 • Portfolio créatif</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_2.png" alt="Site pour DJs et producteurs – Projet 2">
+                    </div>
+                    <div class="project-footer">Projet 2 • Site pour DJs &amp; producteurs</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_3.png" alt="Site d’association de secourisme – Projet 3">
+                    </div>
+                    <div class="project-footer">Projet 3 • Association de secourisme</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_4.png" alt="Site e-commerce magasin de vêtements – Projet 4">
+                    </div>
+                    <div class="project-footer">Projet 4 • Magasin de vêtements</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_5.png" alt="Site d’agence de voyage – Projet 5">
+                    </div>
+                    <div class="project-footer">Projet 5 • Agence de voyage</div>
+                </a>
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_1.png" alt="Portfolio créatif – Projet 1">
+                    </div>
+                    <div class="project-footer">Projet 1 • Portfolio créatif</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_2.png" alt="Site pour DJs et producteurs – Projet 2">
+                    </div>
+                    <div class="project-footer">Projet 2 • Site pour DJs &amp; producteurs</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_3.png" alt="Site d’association de secourisme – Projet 3">
+                    </div>
+                    <div class="project-footer">Projet 3 • Association de secourisme</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_4.png" alt="Site e-commerce magasin de vêtements – Projet 4">
+                    </div>
+                    <div class="project-footer">Projet 4 • Magasin de vêtements</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_5.png" alt="Site d’agence de voyage – Projet 5">
+                    </div>
+                    <div class="project-footer">Projet 5 • Agence de voyage</div>
+                </a>
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_1.png" alt="Portfolio créatif – Projet 1">
+                    </div>
+                    <div class="project-footer">Projet 1 • Portfolio créatif</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_2.png" alt="Site pour DJs et producteurs – Projet 2">
+                    </div>
+                    <div class="project-footer">Projet 2 • Site pour DJs &amp; producteurs</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_3.png" alt="Site d’association de secourisme – Projet 3">
+                    </div>
+                    <div class="project-footer">Projet 3 • Association de secourisme</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_4.png" alt="Site e-commerce magasin de vêtements – Projet 4">
+                    </div>
+                    <div class="project-footer">Projet 4 • Magasin de vêtements</div>
+                </a>
+
+                <a href="#" class="project-card" aria-label="Voir le projet détaillé">
+                    <div class="project-body">
+                        <img src="assets/projet_5.png" alt="Site d’agence de voyage – Projet 5">
+                    </div>
+                    <div class="project-footer">Projet 5 • Agence de voyage</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE CONTINU #2 (inverse, entre PROJETS et CONTACT) -->
+    <div class="marquee marquee--reverse" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Codaris • Agence de développement web</span>
+            <span>Design sur-mesure</span>
+            <span>Performances &amp; SEO</span>
+            <span>Accompagnement de A à Z</span>
+            <span>Sites pensés pour convertir</span>
+            <span>Codaris • Agence de développement web</span>
+            <span>Design sur-mesure</span>
+            <span>Performances &amp; SEO</span>
+            <span>Accompagnement de A à Z</span>
+            <span>Sites pensés pour convertir</span>
+            <span>Codaris • Agence de développement web</span>
+            <span>Design sur-mesure</span>
+            <span>Performances &amp; SEO</span>
+            <span>Accompagnement de A à Z</span>
+            <span>Sites pensés pour convertir</span>
+            <span>Codaris • Agence de développement web</span>
+            <span>Design sur-mesure</span>
+            <span>Performances &amp; SEO</span>
+            <span>Accompagnement de A à Z</span>
+            <span>Sites pensés pour convertir</span>
+            <span>Codaris • Agence de développement web</span>
+            <span>Design sur-mesure</span>
+            <span>Performances &amp; SEO</span>
+            <span>Accompagnement de A à Z</span>
+            <span>Sites pensés pour convertir</span>
+            <span>Codaris • Agence de développement web</span>
+            <span>Design sur-mesure</span>
+            <span>Performances &amp; SEO</span>
+            <span>Accompagnement de A à Z</span>
+            <span>Sites pensés pour convertir</span>
+            <span>Codaris • Agence de développement web</span>
+            <span>Design sur-mesure</span>
+            <span>Performances &amp; SEO</span>
+            <span>Accompagnement de A à Z</span>
+            <span>Sites pensés pour convertir</span>
+            <span>Codaris • Agence de développement web</span>
+            <span>Design sur-mesure</span>
+            <span>Performances &amp; SEO</span>
+            <span>Accompagnement de A à Z</span>
+            <span>Sites pensés pour convertir</span>
+        </div>
+    </div>
+
+    <!-- SECTION CONTACT -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+        <div class="section-inner">
+            <h2 class="section-title" id="contact-title">Contact</h2>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="field">
+                    <label for="contact-name">Votre nom</label>
+                    <input 
+                        type="text" 
+                        id="contact-name" 
+                        name="name" 
+                        placeholder="Jane Doe" 
+                        required
+                        aria-required="true"
+                        aria-invalid="false"
+                    >
+                    <span class="field-error" id="name-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="contact-email">Votre email</label>
+                    <input 
+                        type="email" 
+                        id="contact-email" 
+                        name="email" 
+                        placeholder="vous@exemple.com" 
+                        required
+                        aria-required="true"
+                        aria-invalid="false"
+                    >
+                    <span class="field-error" id="email-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="contact-project">Votre projet</label>
+                    <textarea 
+                        id="contact-project" 
+                        name="project" 
+                        placeholder="Parlez-nous de votre site idéal..." 
+                        required
+                        aria-required="true"
+                        aria-invalid="false"
+                    ></textarea>
+                    <span class="field-error" id="project-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-message" id="formMessage" role="alert" aria-live="polite"></div>
+                <button type="submit" class="hero-btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SECTION TARIFS -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+        <div class="section-inner">
+            <h2 class="section-title" id="pricing-title">Tarifs</h2>
+
+
+            <div class="pricing-grid" id="pricingGrid">
+                <div class="price-card">
+                    <h3>Essentiel</h3>
+                    <p class="price">à partir de 400€</p>
+                    <ul>
+                        <li>Site vitrine 1–3 pages</li>
+                        <li>Design personnalisé</li>
+                        <li>Optimisation mobile</li>
+                    </ul>
+                </div>
+                <div class="price-card price-card-highlight">
+                    <h3>Business</h3>
+                    <p class="price">à partir de 2100€</p>
+                    <ul>
+                        <li>Jusqu'à 8 pages</li>
+                        <li>Copy orientée conversion</li>
+                        <li>Suivi analytics</li>
+                    </ul>
+                </div>
+                <div class="price-card">
+                    <h3>Sur-mesure</h3>
+                    <p class="price">Sur devis</p>
+                    <ul>
+                        <li>Fonctionnalités avancées</li>
+                        <li>Accompagnement stratégique</li>
+                        <li>Support prioritaire</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <div class="footer-logo">CODARIS</div>
+                <p class="footer-text">Des sites qui convertissent, à votre image.</p>
+            </div>
+            <div class="footer-right">
+                <a href="#home">Home</a>
+                <a href="#projects">Projets</a>
+                <a href="#contact">Contact</a>
+                <a href="#pricing">Tarifs</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> Codaris. Tous droits réservés.</span>
+        </div>
+    </footer>
+
+    <!-- OVERLAY BACKDROP -->
+    <div class="menu-overlay" id="menuOverlay" aria-hidden="true"></div>
+
+    <!-- MENU LATERAL + CAROUSEL VERTICAL -->
+    <aside 
+        class="side-menu" 
+        id="sideMenu" 
+        role="dialog" 
+        aria-modal="true" 
+        aria-label="Menu de navigation"
+        aria-hidden="true"
+    >
+        <div class="side-menu-content">
+            <button 
+                class="close-btn" 
+                id="closeMenu" 
+                aria-label="Fermer le menu de navigation"
+            >
+                <span class="close-icon">✕</span>
+            </button>
+
+            <nav class="carousel" id="carousel" role="navigation" aria-label="Navigation du menu">
+                <a href="#home" class="carousel-item" data-target="home" aria-label="Aller à la section Accueil">
+                    <span class="menu-item-text">HOME</span>
+                    <span class="menu-item-number">01</span>
+                </a>
+                <a href="#projects" class="carousel-item" data-target="projects" aria-label="Aller à la section Projets">
+                    <span class="menu-item-text">NOS PROJETS</span>
+                    <span class="menu-item-number">02</span>
+                </a>
+                <a href="#contact" class="carousel-item" data-target="contact" aria-label="Aller à la section Contact">
+                    <span class="menu-item-text">CONTACT</span>
+                    <span class="menu-item-number">03</span>
+                </a>
+                <a href="#pricing" class="carousel-item" data-target="pricing" aria-label="Aller à la section Tarifs">
+                    <span class="menu-item-text">TARIFS</span>
+                    <span class="menu-item-number">04</span>
+                </a>
+            </nav>
+        </div>
+    </aside>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- SCRIPT PRINCIPAL -->
+    <script src="main.js"></script>
+
+</body>
+</html>
